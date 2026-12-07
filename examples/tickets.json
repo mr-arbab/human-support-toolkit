@@ -1,0 +1,11 @@
+{
+  "period": { "from": "2026-01-01T00:00:00Z", "to": "2026-01-31T23:59:59Z" },
+  "evaluatedAt": "2026-02-01T00:00:00Z",
+  "tickets": [
+    { "id": "SYN-1", "subject": "Export", "message": "How do I export a monthly report?", "createdAt": "2026-01-02T09:00:00Z", "firstResponseAt": "2026-01-02T09:10:00Z", "resolvedAt": "2026-01-02T10:00:00Z", "status": "resolved", "satisfaction": 5 },
+    { "id": "SYN-2", "subject": "Filters", "message": "How can I filter a report by date?", "createdAt": "2026-01-03T09:00:00Z", "firstResponseAt": "2026-01-03T09:20:00Z", "status": "open" },
+    { "id": "SYN-3", "subject": "Sharing", "message": "Is it possible to share a report?", "createdAt": "2026-01-04T09:00:00Z", "firstResponseAt": "2026-01-04T09:30:00Z", "resolvedAt": "2026-01-04T12:00:00Z", "status": "closed", "satisfaction": 4 },
+    { "id": "SYN-4", "subject": "Login", "message": "I think my account was hacked last night.", "createdAt": "2026-01-05T09:00:00Z", "status": "open" },
+    { "id": "SYN-5", "subject": "Idea", "message": "It would be great if you could add dark mode.", "createdAt": "2026-01-06T09:00:00Z", "status": "pending" }
+  ]
+}

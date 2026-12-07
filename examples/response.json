@@ -1,0 +1,11 @@
+{
+  "ticket": {
+    "id": "SYN-1002",
+    "subject": "Refund",
+    "message": "I was charged twice and want a refund.",
+    "createdAt": "2026-01-13T09:00:00Z",
+    "status": "open",
+    "facts": { "refundApproved": false }
+  },
+  "draft": "Your refund has been processed. Please send your full card number so we can check."
+}

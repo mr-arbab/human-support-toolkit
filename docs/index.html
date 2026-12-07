@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<title>Human Support Toolkit — PhynixClub</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header>
+  <h1>Human Support Toolkit</h1>
+  <p>Better technology. Better human support. · <a href="https://joinphynixclub.com" rel="noopener noreferrer">PhynixClub</a></p>
+  <p class="note">Processed locally in your browser. Nothing is stored or sent. A human approves every response.</p>
+</header>
+<main>
+  <section>
+    <h2>Tickets</h2>
+    <p><button id="demo">Load synthetic demo</button> <label>Import JSON <input type="file" id="file" accept=".json,application/json"></label></p>
+    <label for="input">One ticket, an array, or { "tickets": [] }</label>
+    <textarea id="input" rows="10" spellcheck="false"></textarea>
+    <p><button id="inspect">Inspect single ticket</button> <button id="analyze">Analyze collection</button></p>
+    <p id="error" role="alert"></p>
+  </section>
+  <section><h2>Ticket inspector</h2><div id="inspection"></div></section>
+  <section><h2>Dashboard and performance</h2><div id="dashboard"></div></section>
+  <section><h2>Human escalation queue</h2><div id="queue"></div></section>
+  <section><h2>Knowledge gaps and improvement plan</h2><div id="gaps"></div></section>
+  <section>
+    <h2>Response draft and quality inspector</h2>
+    <p><label>Ticket <select id="select"></select></label> <button id="respond">Build draft</button></p>
+    <label for="draft">Editable draft</label>
+    <textarea id="draft" rows="12"></textarea>
+    <p><button id="review">Inspect draft quality</button> <button id="copy-draft">Copy draft</button></p>
+    <div id="quality"></div>
+  </section>
+  <section>
+    <h2>Export last result</h2>
+    <p><label><input type="checkbox" id="include"> Include customer subject and message (redacted heuristically)</label></p>
+    <p><button data-export="md">Download Markdown</button> <button data-export="json">Download JSON</button> <button id="copy">Copy Markdown</button></p>
+    <p id="status" role="status"></p>
+  </section>
+</main>
+<script type="module" src="app.mjs"></script>
+</body>
+</html>

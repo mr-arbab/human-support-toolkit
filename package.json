@@ -1,0 +1,13 @@
+{
+  "name": "human-support-toolkit",
+  "version": "0.1.0",
+  "description": "Local-first customer support intelligence with human approval.",
+  "type": "module",
+  "private": true,
+  "license": "MIT",
+  "homepage": "https://joinphynixclub.com",
+  "bin": { "human-support": "bin/human-support.mjs" },
+  "exports": "./docs/core.mjs",
+  "engines": { "node": ">=20" },
+  "scripts": { "test": "node --test tests/toolkit.test.mjs" }
+}

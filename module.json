@@ -1,0 +1,26 @@
+{
+  "id": "human-support-toolkit",
+  "name": "Human Support Toolkit",
+  "version": "0.1.0",
+  "organization": "PhynixClub",
+  "category": "customer-support",
+  "entryPoint": "docs/core.mjs",
+  "operations": {
+    "inspect": "ticket | { ticket, rules?, includeMessages? }",
+    "analyze": "ticket[] | { tickets, period?: { from?, to? }, evaluatedAt?, rules?, includeMessages? }",
+    "respond": "ticket | { ticket, rules? }",
+    "review": "{ draft, ticket?, rules? }"
+  },
+  "ticket": {
+    "id": "string", "subject": "string", "message": "string", "createdAt": "ISO 8601 with timezone",
+    "status": "open | pending | resolved | closed", "category": "optional", "priority": "optional",
+    "firstResponseAt": "optional ISO 8601", "resolvedAt": "optional ISO 8601", "satisfaction": "optional integer 1-5",
+    "previousContacts": "optional number", "facts": "optional { refundApproved?, paymentConfirmed? }"
+  },
+  "output": {
+    "schemaVersion": "1.0",
+    "fields": ["schemaVersion", "moduleId", "status", "results", "findings", "assumptions", "limitations"],
+    "status": ["ok", "needs_review", "error"],
+    "humanFlags": ["results.escalation.required", "results.humanReviewRequired", "results.mandatoryHumanReview", "results.requiresHumanApproval"]
+  }
+}
