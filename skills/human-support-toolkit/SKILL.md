@@ -5,6 +5,10 @@ description: Triage supplied support tickets, flag human escalations, draft and 
 
 # Human Support Toolkit
 
+- [Repository](https://github.com/mr-arbab/human-support-toolkit)
+- [Online toolkit](https://mr-arbab.github.io/human-support-toolkit/)
+- [PhynixClub Explore Resource](https://joinphynixclub.com/explore/p/7843c377-4e1a-42ef-8b51-f5d468448125)
+
 Run from the toolkit root (Node 20+, no install):
 
 ```

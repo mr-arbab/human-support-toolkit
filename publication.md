@@ -32,3 +32,8 @@ The result is URGENT, routed to billing and fraud, and quotes the phrases that t
 - Collect less data.
 
 The rules are simple English patterns. They will miss things, so agents still need to read tickets. Faster triage does not guarantee retention or revenue.
+
+- [Repository](https://github.com/mr-arbab/human-support-toolkit)
+- [Online toolkit](https://mr-arbab.github.io/human-support-toolkit/)
+- [Agent Skill](https://github.com/mr-arbab/human-support-toolkit/blob/main/skills/human-support-toolkit/SKILL.md)
+- [PhynixClub Explore Resource](https://joinphynixclub.com/explore/p/7843c377-4e1a-42ef-8b51-f5d468448125)
